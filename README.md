@@ -1,75 +1,56 @@
-<<<<<<< HEAD
-# Getting Started with Create React App
+SmartTrack is a Computer Vision-enabled QR-based lifecycle management system designed to digitally track railway track fittings such as rail clips, pads, liners, and sleepers across their operational lifecycle.
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Developed for 20th Avishkar Research Convention 2025-26 under Category C2 – Commerce, Management & Law.
 
-## Available Scripts
+ Key Features
 
-In the project directory, you can run:
+QR-based digital identification
 
-### `npm start`
+Computer vision-assisted inspection
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Vendor registration & batch tracking
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Depot inventory management
 
-### `npm test`
+Track installation mapping (offline support)
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Periodic inspection tracking
 
-### `npm run build`
+Centralized dashboard & reporting
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Lifecycle closure & replacement monitoring
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+ Technologies Used
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+React.js
 
-### `npm run eject`
+Supabase
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+QR Code Integration
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Computer Vision (Image-based inspection logic)
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+REST APIs
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Cloud-based registry system
 
-## Learn More
+ Research Objectives
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Design QR-based digital identification framework
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Develop image-based inspection module
 
-### Code Splitting
+Centralized QR registry for lifecycle tracking
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Improve safety, transparency & accountability
 
-### Analyzing the Bundle Size
+ Impact
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+Enhances railway safety
 
-### Making a Progressive Web App
+Reduces manual workload
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+Improves traceability
 
-### Advanced Configuration
+Supports Digital India initiatives
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
-=======
-# Railway
-Project
->>>>>>> d79095c2a88a3b685f728f66341026d68fd5bcf5
