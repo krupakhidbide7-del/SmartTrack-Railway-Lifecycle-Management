@@ -1,0 +1,259 @@
+/* ---------- GLOBAL RESET ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ---------- MAIN BACKGROUND ---------- */
+.auth-bg {
+  height: 100vh;
+  width: 100vw;
+  background: rgb(255, 255, 255); /* WHITE BACKGROUND */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+}
+
+/* ---------- CARD ---------- */
+.auth-wrapper {
+  border-radius: 20px;
+  width: 100%;
+  max-width: 430px;
+  padding: 20px;
+  position: relative;
+  z-index: 2;
+  border: 2px solid #044cde;
+
+}
+
+.auth-card {
+  border-radius: 18px;
+  padding: 35px 30px;
+  width: 100%;
+  animation: fadeIn 0.7s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------- HEADER ---------- */
+.auth-header {
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+.auth-header h1 {
+  font-size: 26px;
+  font-weight: 600;
+  color: #0033cc; /* Blue Text */
+}
+
+.auth-header p {
+  font-size: 14px;
+  color: #0055ff;
+  margin-top: 4px;
+}
+
+/* ---------- FORM ---------- */
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  color: #0033cc;
+  font-size: 14px;
+  margin-bottom: 5px;
+  display: inline-block;
+}
+
+.input-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+/* ---------- INPUTS ---------- */
+input {
+  width: 100%;
+  padding: 10px 14px;
+  background: white;
+  border: 2px solid #b7ccff;
+  outline: none;
+  font-size: 15px;
+  border-radius: 10px;
+  color: #0033cc; /* Text Blue */
+  transition: 0.25s ease-in-out;
+}
+
+input::placeholder {
+  color: #8dadff;
+}
+
+input:hover {
+  border: 2px solid #7fa6ff;
+}
+
+input:focus {
+  border: 2px solid #0033cc;
+  background: #eef2ff;
+  box-shadow: 0 0 6px rgba(0, 51, 204, 0.35);
+}
+
+/* Eye Icon */
+.toggle-pass {
+  position: absolute;
+  right: 12px;
+  cursor: pointer;
+  background: none;
+  border: none;
+  color: #0033cc;
+}
+
+/* ---------- BUTTON ---------- */
+.submit-btn {
+  width: 100%;
+  background: #0033cc; /* Blue Button */
+  border: none;
+  padding: 13px;
+  margin-top: 5px;
+  border-radius: 10px;
+  font-size: 17px;
+  font-weight: 500;
+  cursor: pointer;
+  color: white;
+  transition: 0.28s;
+}
+
+.submit-btn:hover {
+  background: #0026a3;
+  transform: translateY(-2px);
+}
+
+.submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ---------- OTHER OPTIONS ---------- */
+.login-options {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0px 20px 0px;
+}
+
+.remember-me {
+  display: flex;
+  
+  align-items: center;
+  gap: 6px;
+  color: #0033cc;
+  font-size: 14px;
+}
+
+.remember-me input[type="checkbox"] {
+  width: 14px;
+  height: 16px;
+  margin-left: 2px;
+  cursor: pointer;
+}
+
+.forgot-btn {
+  border: none;
+  text-decoration: underline;
+  font-size: 14px;
+  font-weight: 400;
+  cursor: pointer;
+  color: #0033cc; /* Normal blue */
+  background: none;
+}
+
+/* ---------- TOGGLE SIGN UP / SIGN IN ---------- */
+.toggle-login {
+  text-align: center;
+  margin-top: 16px;
+  font-size: 14px;
+  color: #0033cc;
+}
+
+.toggle-login button {
+  background: none;
+  border: none;
+  text-decoration: underline;
+  font-size: 14px;
+  color: #0033cc; /* Normal blue */
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.toggle-login button:hover {
+  text-decoration: underline;
+}
+
+.login-logo {
+  width: 150px;
+  height: 120px;
+  display: block;
+  margin: 0 auto;         /* center logo */
+  margin-top: -15px;
+}
+
+
+/* ---------- RESPONSIVE ---------- */
+
+@media (max-width: 768px) {
+  .login-logo {
+    width: 110px;
+    height: 90px;
+  }
+}
+
+@media (max-width: 480px) {
+  .login-logo {
+    width: 85px;
+    height: 85px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .auth-card {
+    padding: 26px 22px;
+  }
+  .auth-header h1 {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 22px 18px;
+  }
+  .auth-header h1 {
+    font-size: 20px;
+  }
+  .submit-btn {
+    font-size: 15px;
+    padding: 11px;
+  }
+  input {
+    padding: 11px 14px;
+    font-size: 14px;
+  }
+}
+
+@media (max-height: 500px) {
+  .auth-bg {
+    align-items: flex-start;
+    padding-top: 20px;
+  }
+  .auth-card {
+    margin-top: 10px;
+    padding: 20px;
+  }
+}
